@@ -1,4 +1,4 @@
-# Inference Portfolio
+# LLM Inference Lab
 
 Twelve hands-on projects in LLM inference infrastructure, built from scratch while learning.
 The aim is to understand *why* inference systems are built the way they are (memory bandwidth,
