@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+*.safetensors
+*.bin
+*.gguf
+.env
+*.ncu-rep
+*.nsys-rep
